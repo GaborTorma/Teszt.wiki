@@ -1,6 +1,8 @@
 Welcome to the Teszt wiki!
 
 `
-{"saProductCategoryId":"65620",
-"priceRatioProdId":"885884"}
+{
+  "saProductCategoryId":"65620",
+  "priceRatioProdId":"885884"
+}
 `
