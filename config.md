@@ -1,0 +1,5 @@
+## Kötelező elemek
+`{
+   saUserName:,
+   saPassword:
+}`
